@@ -1,0 +1,6 @@
+# Welcome to the formacao-jsf wiki!
+
+Vou utilizar este wiki para informações úteis.
+
+* [Criando projeto JPA com o maven](https://github.com/wapmesquita/formacao-jsf/wiki/Criando-projeto-JPA-com-MAVEN)
+

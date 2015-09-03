@@ -1,8 +1,8 @@
-# Welcome to the formacao-jsf wiki!
+# Welcome to the formacao-web wiki!
 
-Vou utilizar este wiki para informações úteis.
+Este wiki contém informações úteis como:
 
-* [Criando projeto JPA com o maven](https://github.com/wapmesquita/formacao-jsf/wiki/Criando-projeto-JPA-com-MAVEN)
+* [Meu projeto JSF](https://github.com/wapmesquita/formacao-jsf/wiki/projeto-jsf)
 
 * [Configurando herança de projetos com MAVEN](https://github.com/wapmesquita/formacao-jsf/wiki/Criando-heran%C3%A7a-de-projeto-com-o-maven)
 
